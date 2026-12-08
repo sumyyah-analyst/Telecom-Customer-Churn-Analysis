@@ -59,4 +59,4 @@ The Power BI dashboard includes:
 ## Conclusion
 This project demonstrates practical skills in data cleaning, exploratory data analysis, DAX calculations, SQL, Python, and Power BI dashboard development.
 
-**Author:**Sumayah H.
+Author:Sumayah H.
